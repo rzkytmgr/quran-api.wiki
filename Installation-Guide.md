@@ -1,8 +1,8 @@
-## Local Installation
+# Local Installation
 
 This section will walk you through the steps to install and set up the Static Quran Restful API on your local machine or server. The API is built using Node.js with either JavaScript or TypeScript, and it utilizes the Express web framework to provide a simple yet efficient way to access Quranic data and Murottal audio.
 
-### Prerequisites
+## Prerequisites
 
 1. **Node.js (Version >= v20)**  
 The project requires Node.js version 20 or higher. If you don't have it installed, you can use [nvm](https://github.com/nvm-sh/nvm) (Node Version Manager) to easily install and manage Node versions on your machine.
@@ -18,7 +18,7 @@ The project uses pnpm (a fast, disk space-efficient package manager) instead of 
 npm install -g pnpm
 ```
 
-### Installation Steps
+## Installation Steps
 
 1. **Clone the repository**  
 Begin by cloning the repository to your local machine. In your terminal, run the following command:
@@ -57,7 +57,7 @@ Additional Notes
 * Multilingual Support: The API currently supports English and Bahasa Indonesia. You can contribute by adding other languages or adjusting translation files in the project folder.
 * Audio Files: The API supports Murottal audio from multiple reciters. Please note that these audio files are fetched from third-party services, which may occasionally experience downtime.
 
-## Vercel Deploy
+# Vercel Deploy
 
 You can deploy to your vercel with only one click. Click the Vercel deploy button below to deploy it.
 
